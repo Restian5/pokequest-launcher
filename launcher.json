@@ -1,6 +1,6 @@
 {
  "format": 1,
- "numer": 20261129084701,
+ "numer": 20261129090112,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
  "wersja_paczki": "1.3.5",
  "minecraft": "1.21.1",
@@ -28,7 +28,7 @@
   },
   {
    "tytul": "Strefa Safari",
-   "tekst": "Sześć biomów pod kopułą i rzadsze Pokémony. Zajrzyj na warp Safari.",
+   "tekst": "Dziesięć krain pod ogromną kopułą, rzeki i wzgórza, dużo rzadkich Pokémonów. Bilet kupisz w /safari.",
    "data": "28.11.2026",
    "obraz": "obrazy/nowosc_dzien.jpg",
    "link": "",
@@ -458,8 +458,8 @@
   },
   {
    "s": "resourcepacks/CobbleSerwer-RP.zip",
-   "sha1": "87ab6d7c84eac2c7c3d68b3572e1f84cb8ed19ff",
-   "r": 1624609,
+   "sha1": "ad033d44d8f0cf8c74c37f9aa83a68d340ded00d",
+   "r": 1669587,
    "u": "paczka/resourcepacks/CobbleSerwer-RP.zip"
   },
   {
@@ -503,6 +503,6 @@
  "launcher": {
   "wersja": "1.2.1",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "5a742e6302b60e83f5a19eb84969d9050fe9d70f"
+  "sha1": "e4873f3b69a66949c3a746518f5de6911c4e6835"
  }
 }
