@@ -1,6 +1,13 @@
 {
   "nowosci": [
     {
+      "tytul": "Nowy telefon (V)",
+      "tekst": "Telefon wygląda jak prawdziwy smartfon. Dzwoń do graczy przez Voice Chat z każdej odległości i pisz SMS-y – dojdą nawet, gdy ktoś jest offline.",
+      "data": "29.11.2026",
+      "obraz": "obrazy/nowosc_noc.jpg",
+      "link": ""
+    },
+    {
       "tytul": "Witaj w PokeQuest!",
       "tekst": "Łap Pokémony, walcz z liderami sal i zbieraj odznaki. Wszystko po polsku.",
       "data": "28.11.2026",

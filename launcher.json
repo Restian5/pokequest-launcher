@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261129090112,
+ "numer": 20261129163427,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.3.5",
+ "wersja_paczki": "1.3.6",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -18,6 +18,14 @@
  "tlo": "obrazy/tlo.jpg",
  "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
  "nowosci": [
+  {
+   "tytul": "Nowy telefon (V)",
+   "tekst": "Telefon wygląda jak prawdziwy smartfon. Dzwoń do graczy przez Voice Chat z każdej odległości i pisz SMS-y – dojdą nawet, gdy ktoś jest offline.",
+   "data": "29.11.2026",
+   "obraz": "obrazy/nowosc_noc.jpg",
+   "link": "",
+   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
+  },
   {
    "tytul": "Witaj w PokeQuest!",
    "tekst": "Łap Pokémony, walcz z liderami sal i zbieraj odznaki. Wszystko po polsku.",
@@ -241,10 +249,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.11.0.jar",
-   "sha1": "489397158c7e1bf122dbb5ad02afa1b3fe396bed",
-   "r": 1489115,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.11.0.jar"
+   "s": "mods/cobbleserwer-klawisze-2.12.0.jar",
+   "sha1": "b49d3b7132882346252be8874c021e4fec3b2cc4",
+   "r": 1503967,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.12.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -503,6 +511,6 @@
  "launcher": {
   "wersja": "1.2.1",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "e4873f3b69a66949c3a746518f5de6911c4e6835"
+  "sha1": "6952e2f048f996fd559241367a0d4b1819e75b00"
  }
 }
