@@ -1,0 +1,498 @@
+{
+ "format": 1,
+ "numer": 20261129083515,
+ "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
+ "wersja_paczki": "1.3.5",
+ "minecraft": "1.21.1",
+ "fabric": "0.20.1",
+ "serwer": {
+  "nazwa": "PokeQuest",
+  "adres": "83.5.165.165",
+  "port": 25565,
+  "lan": "192.168.1.10"
+ },
+ "linki": {
+  "discord": "",
+  "www": ""
+ },
+ "tlo": "obrazy/tlo.jpg",
+ "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
+ "nowosci": [
+  {
+   "tytul": "Witaj w PokeQuest!",
+   "tekst": "Łap Pokémony, walcz z liderami sal i zbieraj odznaki. Wszystko po polsku.",
+   "data": "28.11.2026",
+   "obraz": "obrazy/nowosc_zachod.jpg",
+   "link": "",
+   "obraz_sha1": "e471edb6885483810e79ff8e9e7d713c7b17ee3a"
+  },
+  {
+   "tytul": "Strefa Safari",
+   "tekst": "Sześć biomów pod kopułą i rzadsze Pokémony. Zajrzyj na warp Safari.",
+   "data": "28.11.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
+  {
+   "tytul": "Kasyno MineVegas",
+   "tekst": "Ruletka i stoły na żetony. Wpisz /kasyno i spróbuj szczęścia.",
+   "data": "28.11.2026",
+   "obraz": "obrazy/nowosc_kasyno.jpg",
+   "link": "",
+   "obraz_sha1": "9871bd1d4b57504238e6463f0213c6e4c770516f"
+  },
+  {
+   "tytul": "Walki rankingowe",
+   "tekst": "Zmierz się z innymi trenerami na arenie i wspinaj się w /ranking.",
+   "data": "28.11.2026",
+   "obraz": "obrazy/nowosc_noc.jpg",
+   "link": "",
+   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
+  }
+ ],
+ "zarzadzane": [
+  "mods"
+ ],
+ "opcje": "version:3955\nlang:pl_pl\nnarrator:0\nonboardAccessibility:false\nskipMultiplayerWarning:true\njoinedFirstServer:true\ntutorialStep:none\nhideBundleTutorial:true\nrenderDistance:10\nsimulationDistance:8\nguiScale:3\nresourcePacks:[\"vanilla\",\"file/CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip\",\"file/Cosmeticmons.zip\",\"file/Doctors Cobblemon Cosmetics.zip\",\"file/cobblemon_Cosmetic_Expansion.zip\",\"file/pokopia-1.1.zip\",\"fabric\",\"file/CobbleSerwer-RP.zip\"]\nincompatibleResourcePacks:[\"file/cobblemon_Cosmetic_Expansion.zip\"]\nkey_key.loadToolbarActivator:key.keyboard.unknown\nkey_key.saveToolbarActivator:key.keyboard.unknown\nkey_key.cobblemon.throwpartypokemon:key.keyboard.r\nkey_key.cobblemon.summary:key.keyboard.m\nkey_key.cobblemon.hideparty:key.keyboard.o\nkey_key.cobblemon.upshiftparty:key.keyboard.up\nkey_key.cobblemon.downshiftparty:key.keyboard.down\nkey_key.cobblemon.ridingfreelook:key.keyboard.left.alt\nkey_key.cobbleserwer.menu:key.keyboard.x\nkey_key.cobbleserwer.misje:key.keyboard.u\nkey_key.cobbleserwer.telefon:key.keyboard.v\nkey_key.travelersbackpack.inventory:key.keyboard.b\nkey_key.cobblebadges.badge_case:key.keyboard.y\nkey_key.fightorflight.startbattle:key.keyboard.g\nkey_key.cobblemonraiddens.accept:key.keyboard.page.up\nkey_key.cobblemonraiddens.deny:key.keyboard.page.down\nkey_key.cobblemonraiddens.mouse:key.keyboard.unknown\nkey_accessories.key.open_accessories_screen:key.keyboard.h\nkey_gui.xaero_open_map:key.keyboard.k\nkey_gui.xaero_waypoints_key:key.keyboard.j\nkey_gui.xaero_new_waypoint:key.keyboard.unknown\nkey_gui.xaero_enlarge_map:key.keyboard.z\nkey_gui.xaero_minimap_settings:key.keyboard.unknown\nkey_gui.xaero_open_settings:key.keyboard.unknown\nkey_key.voice_chat:key.keyboard.c\nkey_key.mute_microphone:key.keyboard.n\nkey_key.disable_voice_chat:key.keyboard.unknown\nkey_key.hide_icons:key.keyboard.unknown\nkey_key.voice_chat_group:key.keyboard.unknown\nkey_key.ftbquests.gui.search:key.keyboard.unknown\nkey_key.ftbquests.gui.player_prefs:key.keyboard.unknown\nkey_key.ftbquests.gui.recenter:key.keyboard.unknown\nkey_key.ftbquests.gui.next_chapter:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.undo:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.redo:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.select_all:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.select_none:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.toggle_crosshairs:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.copy:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.paste:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reward_tables:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.complete_object:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reset_object:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.save:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reload_theme:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_title:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_subtitle:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_desc:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_page_break:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_line:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_image:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.unknown\n",
+ "pliki": [
+  {
+   "s": "mods/Adorn-6.3.1+1.21.1-fabric.jar",
+   "sha1": "8040026115bbbea56771f02748f751225c6c701f",
+   "r": 6035949,
+   "u": "https://cdn.modrinth.com/data/E6FUtRJh/versions/kxeS10s2/Adorn-6.3.1%2B1.21.1-fabric.jar"
+  },
+  {
+   "s": "mods/CobbleBadges-fabric-4.0.0+Beta-1+1.21.1.jar",
+   "sha1": "75bedddee2ebca2192891692a82cd91d79f3c4ec",
+   "r": 843407,
+   "u": "https://cdn.modrinth.com/data/SyteL9Kr/versions/I8gERtLO/CobbleBadges-fabric-4.0.0%2BBeta-1%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/CobbleDollars-fabric-2.0.0+Beta-6.1+1.21.1.jar",
+   "sha1": "a3f33a9d51be927c47fe72e12de6789e8bab98f2",
+   "r": 500815,
+   "u": "https://cdn.modrinth.com/data/s7N7AsqL/versions/NQdxKsW7/CobbleDollars-fabric-2.0.0%2BBeta-6.1%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+   "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+   "r": 139966403,
+   "u": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/CobblemonCustomizables-3.0.0-1.8.jar",
+   "sha1": "7c0b21c0e7c02b6a6cd6f690f98151fcdfb12357",
+   "r": 402670,
+   "u": "https://cdn.modrinth.com/data/wOweuFsE/versions/SklZEWfd/CobblemonCustomizables-3.0.0-1.8.jar"
+  },
+  {
+   "s": "mods/Controlling-fabric-1.21.1-19.0.5.jar",
+   "sha1": "22d2407311298d0185b606aa1dd03ae33b98dff3",
+   "r": 83679,
+   "u": "https://cdn.modrinth.com/data/xv94TkTM/versions/hGJDoW2W/Controlling-fabric-1.21.1-19.0.5.jar"
+  },
+  {
+   "s": "mods/Failskins_20.3.jar",
+   "sha1": "e0ae157492243234d2b8b4b55cd567f76efe16a2",
+   "r": 40082046,
+   "u": "https://cdn.modrinth.com/data/GFTKLMrj/versions/5QSfAYlw/Failskins%2020.3.jar"
+  },
+  {
+   "s": "mods/FallingTree-1.21.1-1.21.1.11.jar",
+   "sha1": "7e1b3ee0ba89b556d5a468797bb1b5f4e2b8ccb7",
+   "r": 496356,
+   "u": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar"
+  },
+  {
+   "s": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+   "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+   "r": 633065,
+   "u": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
+  },
+  {
+   "s": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+   "sha1": "5067bdff1d5cc6d2dd89986f98bd8bd7ae62fb98",
+   "r": 342235,
+   "u": "https://cdn.modrinth.com/data/5ZwdcRci/versions/aLnBqxFW/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+   "sha1": "bed67c605cbc991f474b270581cfa04ed48228df",
+   "r": 740746,
+   "u": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar"
+  },
+  {
+   "s": "mods/MoreCobblemonTweaks-fabric-1.3.6.jar",
+   "sha1": "dcb3cd18977975e3f5a81ef0bf049278233bf88e",
+   "r": 138044,
+   "u": "https://cdn.modrinth.com/data/5KWlJ2HC/versions/g4m18yE2/MoreCobblemonTweaks-fabric-1.3.6.jar"
+  },
+  {
+   "s": "mods/MouseTweaks-fabric-mc1.21-2.26.jar",
+   "sha1": "ee81af33a5606ef2cd057e075833d7c69836c210",
+   "r": 75984,
+   "u": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar"
+  },
+  {
+   "s": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+   "sha1": "2777db0b967e80e0659053154f32f14a0e99a7a7",
+   "r": 79531,
+   "u": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar"
+  },
+  {
+   "s": "mods/Terralith_1.21.x_v2.6.2.jar",
+   "sha1": "c200e0c01f48aecd7f34c4be337d8ff65b60c2dc",
+   "r": 2813817,
+   "u": "https://cdn.modrinth.com/data/8oi3bsk5/versions/eWDLFabb/Terralith_1.21.x_v2.6.2.jar"
+  },
+  {
+   "s": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+   "sha1": "e1165f3d5b31d4296f932ec1bc428f2a832c5def",
+   "r": 1103673,
+   "u": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+   "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
+   "r": 1082585,
+   "u": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar"
+  },
+  {
+   "s": "mods/architectury-13.0.12-fabric.jar",
+   "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278",
+   "r": 600949,
+   "u": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+  },
+  {
+   "s": "mods/artifacts-fabric-13.2.4.jar",
+   "sha1": "58c9d21078945dec2d20df05aeacd635be9d3502",
+   "r": 1487812,
+   "u": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/cTss6Iq4/artifacts-fabric-13.2.4.jar"
+  },
+  {
+   "s": "mods/asymmetricbattles-fabric-1.4.4+1.21.1.jar",
+   "sha1": "421619d4c4bfab785bae839e7ecf560ee6763f37",
+   "r": 1339751,
+   "u": "https://cdn.modrinth.com/data/sI88vVWl/versions/4tXgx64l/asymmetricbattles-fabric-1.4.4%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/athena-fabric-1.21.1-4.0.6.jar",
+   "sha1": "92534d85cad33ab1fee598068443c685f4bb06e0",
+   "r": 88425,
+   "u": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/JfyYsWKP/athena-fabric-1.21.1-4.0.6.jar"
+  },
+  {
+   "s": "mods/cardinal-components-api-6.1.3.jar",
+   "sha1": "e762f5205c0fd0f9bed1c04432bf9b51ec832882",
+   "r": 229645,
+   "u": "https://cdn.modrinth.com/data/K01OU20C/versions/nLsCe2VD/cardinal-components-api-6.1.3.jar"
+  },
+  {
+   "s": "mods/chipped-fabric-1.21.1-4.0.2.jar",
+   "sha1": "add18f65d7b131e05313cd98069cb71adac3483c",
+   "r": 15016830,
+   "u": "https://cdn.modrinth.com/data/BAscRYKm/versions/6h2mVZcb/chipped-fabric-1.21.1-4.0.2.jar"
+  },
+  {
+   "s": "mods/cloth-config-15.0.140-fabric.jar",
+   "sha1": "5d82342a2df53fd6df712bfdd583a811572918a4",
+   "r": 1157166,
+   "u": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar"
+  },
+  {
+   "s": "mods/cobblefight-fabric-0.1+1.21.1-pl.jar",
+   "sha1": "7c9b300ced7bfaeb029592566174c23d9ea0fea8",
+   "r": 316766,
+   "u": "paczka/mods/cobblefight-fabric-0.1%2B1.21.1-pl.jar"
+  },
+  {
+   "s": "mods/cobblemon_quests-reloaded-[1.21.1]-fabric-2.0.2+1.8.jar",
+   "sha1": "ac6b5b2489f5f9f82cdac5bc89ccc3c9df354be6",
+   "r": 2964794,
+   "u": "https://cdn.modrinth.com/data/agTMcrPN/versions/PbEpZg8L/cobblemon_quests-reloaded-%5B1.21.1%5D-fabric-2.0.2%2B1.8.jar"
+  },
+  {
+   "s": "mods/cobblemonarmory-1.5.4-fabric-1.21.1.jar",
+   "sha1": "f2ee46e0d7eb54f524392f8ab75c5d4bf94f28dc",
+   "r": 920690,
+   "u": "https://cdn.modrinth.com/data/2GSJkNsi/versions/PtHN23gq/cobblemonarmory-1.5.4-fabric-1.21.1.jar"
+  },
+  {
+   "s": "mods/cobblemonraiddens-fabric-0.14.3+1.21.1.jar",
+   "sha1": "599c8165036788794bf9b90f6cd2d4de55108700",
+   "r": 2941502,
+   "u": "https://cdn.modrinth.com/data/GebWh45l/versions/fQaQCnrv/cobblemonraiddens-fabric-0.14.3%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/cobblenav-fabric-2.4.2.jar",
+   "sha1": "3cc7b24e9a62c82191de5473764283333b1b4d76",
+   "r": 1146123,
+   "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
+  },
+  {
+   "s": "mods/cobbleserwer-klawisze-2.11.0.jar",
+   "sha1": "489397158c7e1bf122dbb5ad02afa1b3fe396bed",
+   "r": 1489115,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.11.0.jar"
+  },
+  {
+   "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
+   "sha1": "a90c4092ed5a65e808013675c59eeaeb4c791ed6",
+   "r": 101631,
+   "u": "https://cdn.modrinth.com/data/6cpT8CUC/versions/Opxo4B2b/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar"
+  },
+  {
+   "s": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+   "sha1": "c0ee92c6d8a48e077aa9b02f3470619eab17d59c",
+   "r": 217532,
+   "u": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/GBH14HiF/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar"
+  },
+  {
+   "s": "mods/emi-1.1.24+1.21.1+fabric.jar",
+   "sha1": "6abcf2a10a629e401bff73a8fd1ad328a72b1482",
+   "r": 1098223,
+   "u": "https://cdn.modrinth.com/data/fRiHVvU7/versions/on5GT1qh/emi-1.1.24%2B1.21.1%2Bfabric.jar"
+  },
+  {
+   "s": "mods/entityculling-fabric-1.12.1-mc1.21.1.jar",
+   "sha1": "1a28b70786ba203b160a406080232ef9834e500c",
+   "r": 1533262,
+   "u": "https://cdn.modrinth.com/data/NNAgCjsB/versions/ePsqkPkO/entityculling-fabric-1.12.1-mc1.21.1.jar"
+  },
+  {
+   "s": "mods/fabric-api-0.116.18+1.21.1.jar",
+   "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
+   "r": 2453884,
+   "u": "https://cdn.modrinth.com/data/P7dR8mSH/versions/5SwzqWUu/fabric-api-0.116.18%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+   "sha1": "f1d4ab6ecd54d9782521333a87eb50724ecb03e0",
+   "r": 8142878,
+   "u": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+  },
+  {
+   "s": "mods/ferritecore-7.0.3-fabric.jar",
+   "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+   "r": 123450,
+   "u": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar"
+  },
+  {
+   "s": "mods/fightorflight-fabric-0.11.3.jar",
+   "sha1": "b5760bd2a7a80a0c21f26c96855bd8541511deee",
+   "r": 1481485,
+   "u": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/FALL8mct/fightorflight-fabric-0.11.3.jar"
+  },
+  {
+   "s": "mods/ftb-library-fabric-2101.1.40.jar",
+   "sha1": "d548ddafa24d163aea634fd88d5f3608d4ec35a2",
+   "r": 1638485,
+   "u": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-fabric/2101.1.40/ftb-library-fabric-2101.1.40.jar"
+  },
+  {
+   "s": "mods/ftb-quests-fabric-2101.1.39.jar",
+   "sha1": "c1281ff2403f979c5ce6f7eeeaed1397b5ef3a4e",
+   "r": 1667614,
+   "u": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-fabric/2101.1.39/ftb-quests-fabric-2101.1.39.jar"
+  },
+  {
+   "s": "mods/ftb-teams-fabric-2101.1.12.jar",
+   "sha1": "bd726c1139e28e629889c5614bb78d3b6682d132",
+   "r": 303993,
+   "u": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-fabric/2101.1.12/ftb-teams-fabric-2101.1.12.jar"
+  },
+  {
+   "s": "mods/geckolib-fabric-1.21.1-4.9.3.jar",
+   "sha1": "b3a6aff6ffff34d20ffde1faa640bcf17ff4b646",
+   "r": 664463,
+   "u": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar"
+  },
+  {
+   "s": "mods/handcrafted-fabric-1.21.1-4.0.3.jar",
+   "sha1": "a9579fecd7ed429c282be21d5c921d220197acc6",
+   "r": 7127377,
+   "u": "https://cdn.modrinth.com/data/pJmCFF0p/versions/f0pKpUWd/handcrafted-fabric-1.21.1-4.0.3.jar"
+  },
+  {
+   "s": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+   "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
+   "r": 797454,
+   "u": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar"
+  },
+  {
+   "s": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+   "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43",
+   "r": 1015426,
+   "u": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar"
+  },
+  {
+   "s": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+   "sha1": "6671786d4c36a33dcefff85d757022c2a8ed535f",
+   "r": 1111591,
+   "u": "https://cdn.modrinth.com/data/EltpO5cN/versions/nar56EsW/lootr-fabric-1.21.1-1.11.38.127.jar"
+  },
+  {
+   "s": "mods/lootrmon-fabric-1.21.1-0.0.0.3.jar",
+   "sha1": "a09db5b7dd916f3c7fb9e1da1bd83c04f14ce4d9",
+   "r": 107470,
+   "u": "https://cdn.modrinth.com/data/ywwXJDli/versions/nquNxBhW/lootrmon-fabric-1.21.1-0.0.0.3.jar"
+  },
+  {
+   "s": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+   "sha1": "2ee181051c1a7ac5bbb8d9ffabdf283631669d01",
+   "r": 20276173,
+   "u": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar"
+  },
+  {
+   "s": "mods/midnightlib-fabric-1.10.0+1.21.1.jar",
+   "sha1": "3120b1329ab0d01b4af4e659495259bffee2ddae",
+   "r": 63975,
+   "u": "https://cdn.modrinth.com/data/codAaoxh/versions/jQ0KXdpD/midnightlib-fabric-1.10.0%2B1.21.1.jar"
+  },
+  {
+   "s": "mods/minevegas-casino-fabric-1.21.1-1.1.2.jar",
+   "sha1": "b32cb682ec7acfde0ec6a5d0b9dcd795b4d73a98",
+   "r": 27139109,
+   "u": "paczka/mods/minevegas-casino-fabric-1.21.1-1.1.2.jar"
+  },
+  {
+   "s": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+   "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872",
+   "r": 471258,
+   "u": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar"
+  },
+  {
+   "s": "mods/modmenu-11.0.5.jar",
+   "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+   "r": 975846,
+   "u": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar"
+  },
+  {
+   "s": "mods/open-parties-and-claims-fabric-1.21.1-0.33.0.jar",
+   "sha1": "685e5f46457d67e001a34c203c0d87b9ae28c27d",
+   "r": 1988229,
+   "u": "https://cdn.modrinth.com/data/gF3BGWvG/versions/4XHYA7yQ/open-parties-and-claims-fabric-1.21.1-0.33.0.jar"
+  },
+  {
+   "s": "mods/owo-lib-0.12.15.4+1.21.jar",
+   "sha1": "45725e6d33b624e565a7a6e5d3627af40814288d",
+   "r": 1183559,
+   "u": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar"
+  },
+  {
+   "s": "mods/placeholder-api-2.4.2+1.21.jar",
+   "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+   "r": 232325,
+   "u": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar"
+  },
+  {
+   "s": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+   "sha1": "3514532fea28e2e1160894428302eb1000af8459",
+   "r": 267864,
+   "u": "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar"
+  },
+  {
+   "s": "mods/rctmod-fabric-1.21.1-0.19.2-beta.jar",
+   "sha1": "dba27885e477a583dffe1a46c83b4df6af96fc4c",
+   "r": 6807725,
+   "u": "https://cdn.modrinth.com/data/lRwTUnD7/versions/rgfBfnW9/rctmod-fabric-1.21.1-0.19.2-beta.jar"
+  },
+  {
+   "s": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
+   "sha1": "cb67e1302b5116953f45556cc61dbcf40d986ecd",
+   "r": 485586,
+   "u": "https://cdn.modrinth.com/data/G1hIVOrD/versions/Hf91FuVF/resourcefullib-fabric-1.21-3.0.12.jar"
+  },
+  {
+   "s": "mods/simplehats-fabric-1.21.1-0.4.1.jar",
+   "sha1": "0cc9927de8cf9ec693b1511c051f140901d588cd",
+   "r": 1418682,
+   "u": "https://cdn.modrinth.com/data/iSkQCp6b/versions/CBwzDCWX/simplehats-fabric-1.21.1-0.4.1.jar"
+  },
+  {
+   "s": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+   "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
+   "r": 1574609,
+   "u": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar"
+  },
+  {
+   "s": "mods/spark-1.10.109-fabric.jar",
+   "sha1": "eff42cbeee6fe9a7f3c57031c23200256366dcd1",
+   "r": 3609981,
+   "u": "https://cdn.modrinth.com/data/l6YH9Als/versions/cALUj9l1/spark-1.10.109-fabric.jar"
+  },
+  {
+   "s": "mods/travelersbackpack-fabric-1.21.1-10.1.40.jar",
+   "sha1": "ac9374f91473db9fc003dad283c1b81f00d13807",
+   "r": 1529427,
+   "u": "https://cdn.modrinth.com/data/rlloIFEV/versions/q2nboqiM/travelersbackpack-fabric-1.21.1-10.1.40.jar"
+  },
+  {
+   "s": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+   "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
+   "r": 5369475,
+   "u": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar"
+  },
+  {
+   "s": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+   "sha1": "5fbb03dd3f22c0c3d5466d1366222d7d277a8df3",
+   "r": 2234556,
+   "u": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar"
+  },
+  {
+   "s": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+   "sha1": "db7ad23fe512dbc13a8286844fd9277c08a7ef5a",
+   "r": 1456162,
+   "u": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar"
+  },
+  {
+   "s": "resourcepacks/CobbleSerwer-RP.zip",
+   "sha1": "87ab6d7c84eac2c7c3d68b3572e1f84cb8ed19ff",
+   "r": 1624609,
+   "u": "paczka/resourcepacks/CobbleSerwer-RP.zip"
+  },
+  {
+   "s": "resourcepacks/CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip",
+   "sha1": "82745faed6e9c77c562ec2ac09e7ac9a12ec8960",
+   "r": 2731677,
+   "u": "https://cdn.modrinth.com/data/M4vjzYDD/versions/jN3II9NG/CobblemonMoreCosmetics%20Release%20v1.1.7-1.21.x.zip"
+  },
+  {
+   "s": "resourcepacks/Cosmeticmons.zip",
+   "sha1": "f2fc8aab78d571059de3ec0157215333d8653145",
+   "r": 122757,
+   "u": "https://cdn.modrinth.com/data/tMqAPQrZ/versions/EXIL3vF0/Cosmeticmons.zip"
+  },
+  {
+   "s": "resourcepacks/Doctors Cobblemon Cosmetics.zip",
+   "sha1": "d3320c2a60d2e5872428ad77dcdbcbc4a565eb66",
+   "r": 276454,
+   "u": "https://cdn.modrinth.com/data/P6ULf2mW/versions/uapUcQyb/Doctors%20Cobblemon%20Cosmetics.zip"
+  },
+  {
+   "s": "resourcepacks/cobblemon_Cosmetic_Expansion.zip",
+   "sha1": "21334e2d95780778962e62c485fa69b63e7431cc",
+   "r": 677746,
+   "u": "https://cdn.modrinth.com/data/qexPhrOF/versions/onZcHLjv/cobblemon_Cosmetic_Expansion.zip"
+  },
+  {
+   "s": "resourcepacks/pokopia-1.1.zip",
+   "sha1": "572a341a84652f611586cb889c486f667bb9a825",
+   "r": 109784,
+   "u": "https://cdn.modrinth.com/data/7bGbiPV6/versions/vMTfqbRo/pokopia-1.1.zip"
+  }
+ ],
+ "ustawienia_modow": [
+  {
+   "s": "config/modernfix-mixins.properties",
+   "klucz": "mixin.perf.dynamic_resources=",
+   "linia": "mixin.perf.dynamic_resources=true"
+  }
+ ],
+ "launcher": {
+  "wersja": "1.2.0",
+  "url": "launcher/PokeQuest.exe",
+  "sha1": "3fbac54d0ced2047ff41d9041a67108fbb969e00"
+ }
+}
