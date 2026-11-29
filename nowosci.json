@@ -1,6 +1,13 @@
 {
   "nowosci": [
     {
+      "tytul": "Pokédex, rewanże i polecenia",
+      "tekst": "W telefonie: Pokédex z listą brakujących Pokémonów i nagrodami. Mistrzowie Ligi walczą w rewanżach z liderami (poziom 100). Zaproś znajomego kodem z /polec – oboje dostaniecie nagrodę.",
+      "data": "29.11.2026",
+      "obraz": "obrazy/nowosc_dzien.jpg",
+      "link": ""
+    },
+    {
       "tytul": "Nowy telefon (V)",
       "tekst": "Telefon wygląda jak prawdziwy smartfon. Dzwoń do graczy przez Voice Chat z każdej odległości i pisz SMS-y – dojdą nawet, gdy ktoś jest offline.",
       "data": "29.11.2026",

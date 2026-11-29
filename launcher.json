@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261129163427,
+ "numer": 20261129170719,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.3.6",
+ "wersja_paczki": "1.3.7",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -18,6 +18,14 @@
  "tlo": "obrazy/tlo.jpg",
  "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
  "nowosci": [
+  {
+   "tytul": "Pokédex, rewanże i polecenia",
+   "tekst": "W telefonie: Pokédex z listą brakujących Pokémonów i nagrodami. Mistrzowie Ligi walczą w rewanżach z liderami (poziom 100). Zaproś znajomego kodem z /polec – oboje dostaniecie nagrodę.",
+   "data": "29.11.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
   {
    "tytul": "Nowy telefon (V)",
    "tekst": "Telefon wygląda jak prawdziwy smartfon. Dzwoń do graczy przez Voice Chat z każdej odległości i pisz SMS-y – dojdą nawet, gdy ktoś jest offline.",
@@ -249,10 +257,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.12.0.jar",
-   "sha1": "b49d3b7132882346252be8874c021e4fec3b2cc4",
-   "r": 1503967,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.12.0.jar"
+   "s": "mods/cobbleserwer-klawisze-2.13.0.jar",
+   "sha1": "a8f4426e0f8d2c7a00ac40a7abf348739ada36eb",
+   "r": 1504236,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.13.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -511,6 +519,6 @@
  "launcher": {
   "wersja": "1.2.1",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "6952e2f048f996fd559241367a0d4b1819e75b00"
+  "sha1": "360a899169587b3f4fb38080071c479b0fb4b068"
  }
 }
