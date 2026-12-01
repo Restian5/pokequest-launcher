@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261130201210,
+ "numer": 20261201104942,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.3.7",
+ "wersja_paczki": "1.3.8",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -257,10 +257,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.13.0.jar",
-   "sha1": "a8f4426e0f8d2c7a00ac40a7abf348739ada36eb",
-   "r": 1504236,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.13.0.jar"
+   "s": "mods/cobbleserwer-klawisze-2.14.0.jar",
+   "sha1": "a62e7869e45811adaf1953496545140fba5e641e",
+   "r": 1513058,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.14.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -519,6 +519,6 @@
  "launcher": {
   "wersja": "1.2.1",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "795c86a7aaae6086068c92d544627d9cf83de2f7"
+  "sha1": "6b1e6a51a07a73c6421acb7baf46a1a373fdcf7f"
  }
 }
