@@ -8,7 +8,7 @@ Wpisz nick i kliknij **GRAJ**: launcher sam pobierze Minecrafta 1.21.1, Fabric, 
 Mody z Modrinth i FTB są pobierane od ich autorów; tutaj leżą tylko pliki, których licencja na to pozwala:
 
 - `mods/cobblefight-fabric-0.1+1.21.1-pl.jar` – CobbleFight – licencja CC0, nasze spolszczenie
-- `mods/cobbleserwer-klawisze-2.15.0.jar` – nasz mod (CC0)
+- `mods/cobbleserwer-klawisze-2.16.0.jar` – nasz mod (CC0)
 - `mods/minevegas-casino-fabric-1.21.1-1.1.2.jar` – MineVegas Casino License (MIT) – plik niezmieniony, licencja w środku
 - `resourcepacks/CobbleSerwer-RP.zip` – nasz resource pack
 
