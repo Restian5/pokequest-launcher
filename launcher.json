@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261205142509,
+ "numer": 20261205153741,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.4.2",
+ "wersja_paczki": "1.5.0",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -18,6 +18,14 @@
  "tlo": "obrazy/tlo.jpg",
  "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
  "nowosci": [
+  {
+   "tytul": "Wszystkie paradoksy i legendy",
+   "tekst": "Nowe modele Pokémonów: wszystkie paradoksy, Ultra Bestie i mityczne są już w grze – w skrzynkach i w eventach na spawnie (mityczny, legendarny, paradoks).",
+   "data": "05.12.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
   {
    "tytul": "Pokédex, rewanże i polecenia",
    "tekst": "W telefonie: Pokédex z listą brakujących Pokémonów i nagrodami. Mistrzowie Ligi walczą w rewanżach z liderami (poziom 100). Zaproś znajomego kodem z /polec – oboje dostaniecie nagrodę.",
@@ -389,6 +397,12 @@
    "u": "paczka/mods/minevegas-casino-fabric-1.21.1-1.1.2.jar"
   },
   {
+   "s": "mods/modccc-1.8.4.jar",
+   "sha1": "b48f4146d5eaa18f5785c0388ec6af7c876dc7d9",
+   "r": 9843493,
+   "u": "https://cdn.modrinth.com/data/qoL4kNxC/versions/rWyUftCW/modccc-1.8.4.jar"
+  },
+  {
    "s": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
    "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872",
    "r": 471258,
@@ -531,6 +545,6 @@
  "launcher": {
   "wersja": "1.2.2",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "04f3eb150a263f60304d387e75cc0e7db672d040"
+  "sha1": "a2c551bc63dabf7539f1efd8515e2ca16541352f"
  }
 }
