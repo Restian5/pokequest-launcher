@@ -11,5 +11,6 @@ Mody z Modrinth i FTB są pobierane od ich autorów; tutaj leżą tylko pliki, k
 - `mods/cobbleserwer-klawisze-2.17.0.jar` – nasz mod (CC0)
 - `mods/minevegas-casino-fabric-1.21.1-1.1.2.jar` – MineVegas Casino License (MIT) – plik niezmieniony, licencja w środku
 - `resourcepacks/CobbleSerwer-RP.zip` – nasz resource pack
+- `resourcepacks/Cobblemon-Polskie-Opisy.zip` – nasze tłumaczenie opisów zdolności i ruchów Cobblemon
 
 MineVegas Casino: https://www.curseforge.com/minecraft/mc-mods/minevegas-casino
