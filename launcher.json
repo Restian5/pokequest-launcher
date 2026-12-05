@@ -1,6 +1,6 @@
 {
  "format": 1,
- "numer": 20261201124326,
+ "numer": 20261205140629,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
  "wersja_paczki": "1.4.1",
  "minecraft": "1.21.1",
@@ -517,8 +517,8 @@
   }
  ],
  "launcher": {
-  "wersja": "1.2.1",
+  "wersja": "1.2.2",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "a6878e20dbb59c01326e8b5b2ffc30594b9980b8"
+  "sha1": "92ccb17388cd8cfbea098c79f418178bf6d9fed7"
  }
 }
