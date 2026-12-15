@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261215164622,
+ "numer": 20261215181731,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.5.4",
+ "wersja_paczki": "1.5.5",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -502,8 +502,8 @@
   },
   {
    "s": "resourcepacks/CobbleSerwer-RP.zip",
-   "sha1": "123ff522577f286aa21592fe9a90c7b187a228d7",
-   "r": 1692291,
+   "sha1": "1ef247c022b85b2fda636e7fb4957a0ad77a78d6",
+   "r": 1695780,
    "u": "paczka/resourcepacks/CobbleSerwer-RP.zip"
   },
   {
@@ -590,6 +590,6 @@
  "launcher": {
   "wersja": "1.2.3",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "e65713cd4785eb996c000493e143308cf5e70133"
+  "sha1": "01741c84de9fb973d2968e873091b1eb486b9d02"
  }
 }
