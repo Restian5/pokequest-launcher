@@ -1,13 +1,13 @@
 {
  "format": 1,
- "numer": 20261206170142,
+ "numer": 20261215094748,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
  "wersja_paczki": "1.5.2",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
   "nazwa": "PokeQuest",
-  "adres": "83.5.218.61",
+  "adres": "83.5.248.125",
   "port": 25565,
   "lan": "192.168.1.10"
  },
@@ -543,6 +543,43 @@
    "u": "https://cdn.modrinth.com/data/7bGbiPV6/versions/vMTfqbRo/pokopia-1.1.zip"
   }
  ],
+ "paczki_wymagane": [
+  {
+   "plik": "CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip",
+   "nad_modami": false,
+   "niezgodna": false
+  },
+  {
+   "plik": "Cosmeticmons.zip",
+   "nad_modami": false,
+   "niezgodna": false
+  },
+  {
+   "plik": "Doctors Cobblemon Cosmetics.zip",
+   "nad_modami": false,
+   "niezgodna": false
+  },
+  {
+   "plik": "cobblemon_Cosmetic_Expansion.zip",
+   "nad_modami": false,
+   "niezgodna": true
+  },
+  {
+   "plik": "pokopia-1.1.zip",
+   "nad_modami": false,
+   "niezgodna": false
+  },
+  {
+   "plik": "Cobblemon-Polskie-Opisy.zip",
+   "nad_modami": true,
+   "niezgodna": false
+  },
+  {
+   "plik": "CobbleSerwer-RP.zip",
+   "nad_modami": true,
+   "niezgodna": false
+  }
+ ],
  "ustawienia_modow": [
   {
    "s": "config/modernfix-mixins.properties",
@@ -551,8 +588,8 @@
   }
  ],
  "launcher": {
-  "wersja": "1.2.2",
+  "wersja": "1.2.3",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "1acdf3342b2aa15894c50777c500df42b51bac42"
+  "sha1": "218d9af062464e868e46e3ffd237931ef71c3e83"
  }
 }
