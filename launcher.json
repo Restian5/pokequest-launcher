@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261226190126,
+ "numer": 20261226205720,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.5.10",
+ "wersja_paczki": "1.5.11",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -18,6 +18,30 @@
  "tlo": "obrazy/tlo.jpg",
  "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
  "nowosci": [
+  {
+   "tytul": "Wyspa Legend – nowy event",
+   "tekst": "Latająca wyspa z miasteczkiem, a na niej Rayquaza i inne legendy: przelatują, burzą domy i strzelają pociskami. Kto spadnie, odpada. Ostatni wygrywa, całość trwa najwyżej 4 minuty.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_noc.jpg",
+   "link": "",
+   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
+  },
+  {
+   "tytul": "Wyszukiwarka w telefonie",
+   "tekst": "Efekty, Kosmetyki 3D i Przemiana mają pole szukania i czytelny podział na kategorie. Kod znajomego wpiszesz teraz w każdej chwili.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
+  {
+   "tytul": "Większe misje i mocniejsi liderzy",
+   "tekst": "Rozbudowane drzewa sag i przepustek, nowe ikony i odnogi. Za pierwszą misję dostajesz YELLOW na 1 dzień. Rewanż z każdym liderem raz dziennie: /rewanz",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_noc.jpg",
+   "link": "",
+   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
+  },
   {
    "tytul": "Rajdy na bossa co 4 godziny",
    "tekst": "O 2, 6, 10, 14, 18 i 22. Dwie minuty zapisów, potem 15 minut walki w Świątyni Burzy. Każdy uczestnik losuje nagrody, a co tydzień w puli jest 5 innych mega kamieni. Szczegóły: /rajd",
@@ -86,30 +110,6 @@
    "tytul": "Pokédex, rewanże i polecenia",
    "tekst": "W telefonie: Pokédex z listą brakujących Pokémonów i nagrodami. Mistrzowie Ligi walczą w rewanżach z liderami (poziom 100). Zaproś znajomego kodem z /polec – oboje dostaniecie nagrodę.",
    "data": "29.11.2026",
-   "obraz": "obrazy/nowosc_dzien.jpg",
-   "link": "",
-   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
-  },
-  {
-   "tytul": "Nowy telefon (N)",
-   "tekst": "Telefon wygląda jak prawdziwy smartfon. Dzwoń do graczy przez Voice Chat z każdej odległości i pisz SMS-y – dojdą nawet, gdy ktoś jest offline.",
-   "data": "29.11.2026",
-   "obraz": "obrazy/nowosc_noc.jpg",
-   "link": "",
-   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
-  },
-  {
-   "tytul": "Witaj w PokeQuest!",
-   "tekst": "Łap Pokémony, walcz z liderami sal i zbieraj odznaki. Wszystko po polsku.",
-   "data": "28.11.2026",
-   "obraz": "obrazy/nowosc_zachod.jpg",
-   "link": "",
-   "obraz_sha1": "e471edb6885483810e79ff8e9e7d713c7b17ee3a"
-  },
-  {
-   "tytul": "Strefa Safari",
-   "tekst": "Dziesięć krain pod ogromną kopułą, rzeki i wzgórza, dużo rzadkich Pokémonów. Bilet kupisz w /safari.",
-   "data": "28.11.2026",
    "obraz": "obrazy/nowosc_dzien.jpg",
    "link": "",
    "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
@@ -311,10 +311,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.24.1.jar",
-   "sha1": "94be4f77cc1258a411a5dbb353aa84bb5feecc42",
-   "r": 4069941,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.24.1.jar"
+   "s": "mods/cobbleserwer-klawisze-2.26.0.jar",
+   "sha1": "794373a14492cedd9ec43cf127edb3321682a951",
+   "r": 4505446,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.26.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -534,8 +534,8 @@
   },
   {
    "s": "resourcepacks/CobbleSerwer-RP.zip",
-   "sha1": "0f46923ac09690040341785df6f0fc7eb5ea696a",
-   "r": 4149709,
+   "sha1": "e35ce826a928be9c10572de5d67af60270930697",
+   "r": 4585184,
    "u": "paczka/resourcepacks/CobbleSerwer-RP.zip"
   },
   {
@@ -622,6 +622,6 @@
  "launcher": {
   "wersja": "1.2.3",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "2a960ec8ad145c82654a46e2c00490a270e8aea9"
+  "sha1": "c48d9fee0f7456b571333953b9bcf77400a6ee61"
  }
 }
