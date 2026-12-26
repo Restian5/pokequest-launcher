@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261226150549,
+ "numer": 20261226165632,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.5.7",
+ "wersja_paczki": "1.5.8",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -18,6 +18,38 @@
  "tlo": "obrazy/tlo.jpg",
  "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
  "nowosci": [
+  {
+   "tytul": "Nowe eventy: TNT Run i Kowadła",
+   "tekst": "Podłoga znika pod nogami albo kowadła lecą z nieba – wygrywa ostatni. Eventy ruszają same, gdy gra min. 5 osób. Zwycięzca losuje klucz, Shiny Token, Token IV, Mega Stone i inne.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_noc.jpg",
+   "link": "",
+   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
+  },
+  {
+   "tytul": "Większe skrzynki i lepsze kity",
+   "tekst": "Więcej nagród w skrzynkach Dziennej, Tygodniowej, Miesięcznej i Epickiej. W Pokémonowych: formy mitycznych, Koraidon, Miraidon i legendy z Ultra Space. Podgląd pokazuje szanse, także na shiny.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
+  {
+   "tytul": "Poleć znajomego",
+   "tekst": "W telefonie (N) → Polecenia masz swój kod i pole na kod znajomego. Gdy nowy gracz przegra 5 godzin, nagrodę dostajecie obaj. Zobaczysz też, ile czasu zostało Twoim poleconym.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_zachod.jpg",
+   "link": "",
+   "obraz_sha1": "e471edb6885483810e79ff8e9e7d713c7b17ee3a"
+  },
+  {
+   "tytul": "Nowe klawisze",
+   "tekst": "Telefon: N, mapa: M, podsumowanie Pokémona: C, menu głosu: V, wyciszenie mikrofonu: lewy Alt. Przytrzymaj B, żeby dodać punkt na mapie. Zmienisz to w Opcje → Sterowanie.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
   {
    "tytul": "Kasyno, /rtp, /tpa i bilety",
    "tekst": "W kasynie działa Sprawdzam i Podwój, a żetony mają nominały 1/10/100/1000. /rtp zawsze na powierzchni, /tpa z przyciskami Akceptuj/Odrzuć. Latanie 5/15/30/60 min, Safari i End 30/60 min. Działki zajmujesz na mapie (M).",
@@ -43,7 +75,7 @@
    "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
   },
   {
-   "tytul": "Nowy telefon (V)",
+   "tytul": "Nowy telefon (N)",
    "tekst": "Telefon wygląda jak prawdziwy smartfon. Dzwoń do graczy przez Voice Chat z każdej odległości i pisz SMS-y – dojdą nawet, gdy ktoś jest offline.",
    "data": "29.11.2026",
    "obraz": "obrazy/nowosc_noc.jpg",
@@ -65,28 +97,12 @@
    "obraz": "obrazy/nowosc_dzien.jpg",
    "link": "",
    "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
-  },
-  {
-   "tytul": "Kasyno MineVegas",
-   "tekst": "Ruletka i stoły na żetony. Wpisz /kasyno i spróbuj szczęścia.",
-   "data": "28.11.2026",
-   "obraz": "obrazy/nowosc_kasyno.jpg",
-   "link": "",
-   "obraz_sha1": "9871bd1d4b57504238e6463f0213c6e4c770516f"
-  },
-  {
-   "tytul": "Walki rankingowe",
-   "tekst": "Zmierz się z innymi trenerami na arenie i wspinaj się w /ranking.",
-   "data": "28.11.2026",
-   "obraz": "obrazy/nowosc_noc.jpg",
-   "link": "",
-   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
   }
  ],
  "zarzadzane": [
   "mods"
  ],
- "opcje": "version:3955\nlang:pl_pl\nnarrator:0\nonboardAccessibility:false\nskipMultiplayerWarning:true\njoinedFirstServer:true\ntutorialStep:none\nhideBundleTutorial:true\nrenderDistance:10\nsimulationDistance:8\nfov:0.5\ngamma:1.0\nguiScale:2\nresourcePacks:[\"vanilla\",\"file/CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip\",\"file/Cosmeticmons.zip\",\"file/Doctors Cobblemon Cosmetics.zip\",\"file/cobblemon_Cosmetic_Expansion.zip\",\"file/pokopia-1.1.zip\",\"fabric\",\"file/Cobblemon-Polskie-Opisy.zip\",\"file/CobbleSerwer-RP.zip\"]\nincompatibleResourcePacks:[\"file/cobblemon_Cosmetic_Expansion.zip\"]\nkey_key.loadToolbarActivator:key.keyboard.unknown\nkey_key.saveToolbarActivator:key.keyboard.unknown\nkey_key.cobblemon.throwpartypokemon:key.keyboard.r\nkey_key.cobblemon.summary:key.keyboard.m\nkey_key.cobblemon.hideparty:key.keyboard.o\nkey_key.cobblemon.upshiftparty:key.keyboard.up\nkey_key.cobblemon.downshiftparty:key.keyboard.down\nkey_key.cobblemon.ridingfreelook:key.keyboard.left.alt\nkey_key.cobbleserwer.menu:key.keyboard.x\nkey_key.cobbleserwer.misje:key.keyboard.u\nkey_key.cobbleserwer.telefon:key.keyboard.v\nkey_key.travelersbackpack.inventory:key.keyboard.b\nkey_key.cobblebadges.badge_case:key.keyboard.y\nkey_key.fightorflight.startbattle:key.keyboard.g\nkey_key.cobblemonraiddens.accept:key.keyboard.page.up\nkey_key.cobblemonraiddens.deny:key.keyboard.page.down\nkey_key.cobblemonraiddens.mouse:key.keyboard.unknown\nkey_accessories.key.open_accessories_screen:key.keyboard.h\nkey_gui.xaero_open_map:key.keyboard.k\nkey_gui.xaero_waypoints_key:key.keyboard.j\nkey_gui.xaero_new_waypoint:key.keyboard.unknown\nkey_gui.xaero_enlarge_map:key.keyboard.z\nkey_gui.xaero_minimap_settings:key.keyboard.unknown\nkey_gui.xaero_open_settings:key.keyboard.unknown\nkey_key.voice_chat:key.keyboard.c\nkey_key.mute_microphone:key.keyboard.n\nkey_key.disable_voice_chat:key.keyboard.unknown\nkey_key.hide_icons:key.keyboard.unknown\nkey_key.voice_chat_group:key.keyboard.unknown\nkey_key.ftbquests.gui.search:key.keyboard.unknown\nkey_key.ftbquests.gui.player_prefs:key.keyboard.unknown\nkey_key.ftbquests.gui.recenter:key.keyboard.unknown\nkey_key.ftbquests.gui.next_chapter:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.undo:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.redo:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.select_all:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.select_none:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.toggle_crosshairs:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.copy:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.paste:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reward_tables:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.complete_object:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reset_object:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.save:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reload_theme:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_title:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_subtitle:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_desc:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_page_break:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_line:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_image:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.unknown\n",
+ "opcje": "version:3955\nlang:pl_pl\nnarrator:0\nonboardAccessibility:false\nskipMultiplayerWarning:true\njoinedFirstServer:true\ntutorialStep:none\nhideBundleTutorial:true\nrenderDistance:10\nsimulationDistance:8\nfov:0.5\ngamma:1.0\nguiScale:2\nresourcePacks:[\"vanilla\",\"file/CobblemonMoreCosmetics Release v1.1.7-1.21.x.zip\",\"file/Cosmeticmons.zip\",\"file/Doctors Cobblemon Cosmetics.zip\",\"file/cobblemon_Cosmetic_Expansion.zip\",\"file/pokopia-1.1.zip\",\"fabric\",\"file/Cobblemon-Polskie-Opisy.zip\",\"file/CobbleSerwer-RP.zip\"]\nincompatibleResourcePacks:[\"file/cobblemon_Cosmetic_Expansion.zip\"]\nkey_key.loadToolbarActivator:key.keyboard.unknown\nkey_key.saveToolbarActivator:key.keyboard.unknown\nkey_key.cobblemon.throwpartypokemon:key.keyboard.r\nkey_key.cobblemon.summary:key.keyboard.c\nkey_key.cobblemon.hideparty:key.keyboard.o\nkey_key.cobblemon.upshiftparty:key.keyboard.up\nkey_key.cobblemon.downshiftparty:key.keyboard.down\nkey_key.cobblemon.ridingfreelook:key.keyboard.left.alt\nkey_key.cobbleserwer.menu:key.keyboard.x\nkey_key.cobbleserwer.misje:key.keyboard.u\nkey_key.cobbleserwer.telefon:key.keyboard.n\nkey_key.travelersbackpack.inventory:key.keyboard.b\nkey_key.cobblebadges.badge_case:key.keyboard.unknown\nkey_key.fightorflight.startbattle:key.keyboard.g\nkey_key.cobblemonraiddens.accept:key.keyboard.g\nkey_key.cobblemonraiddens.deny:key.keyboard.g\nkey_key.cobblemonraiddens.mouse:key.keyboard.unknown\nkey_accessories.key.open_accessories_screen:key.keyboard.h\nkey_gui.xaero_open_map:key.keyboard.m\nkey_gui.xaero_waypoints_key:key.keyboard.j\nkey_gui.xaero_new_waypoint:key.keyboard.b\nkey_gui.xaero_enlarge_map:key.keyboard.z\nkey_gui.xaero_minimap_settings:key.keyboard.unknown\nkey_gui.xaero_open_settings:key.keyboard.unknown\nkey_key.voice_chat:key.keyboard.v\nkey_key.mute_microphone:key.keyboard.left.alt\nkey_key.disable_voice_chat:key.keyboard.unknown\nkey_key.hide_icons:key.keyboard.unknown\nkey_key.voice_chat_group:key.keyboard.unknown\nkey_key.ftbquests.gui.search:key.keyboard.unknown\nkey_key.ftbquests.gui.player_prefs:key.keyboard.unknown\nkey_key.ftbquests.gui.recenter:key.keyboard.unknown\nkey_key.ftbquests.gui.next_chapter:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.undo:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.redo:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.select_all:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.select_none:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.toggle_crosshairs:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.copy:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.paste:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reward_tables:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.complete_object:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reset_object:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.save:key.keyboard.unknown\nkey_key.ftbquests.gui_editor.reload_theme:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_title:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_subtitle:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_desc:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_page_break:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_line:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.add_image:key.keyboard.unknown\nkey_key.ftbquests.gui_quest_panel.edit_quest_props:key.keyboard.unknown\n",
  "opcje_raz": [
   {
    "id": "2026-11-29-wyglad",
@@ -279,10 +295,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.20.0.jar",
-   "sha1": "782e6d91f27d0c4f4b53341c1cb742bb61b4b51a",
-   "r": 1591314,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.20.0.jar"
+   "s": "mods/cobbleserwer-klawisze-2.22.0.jar",
+   "sha1": "e316e0cf190a86187fcf7a72eefc3badae853f3d",
+   "r": 1597928,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.22.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -590,6 +606,6 @@
  "launcher": {
   "wersja": "1.2.3",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "f00c27265653012eb5b364c8807dbc78dadffffc"
+  "sha1": "d14427649455c3e08285816afadc1ac9215f7f24"
  }
 }
