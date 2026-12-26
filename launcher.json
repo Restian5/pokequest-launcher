@@ -1,13 +1,13 @@
 {
  "format": 1,
- "numer": 20261221174607,
+ "numer": 20261226150549,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.5.6",
+ "wersja_paczki": "1.5.7",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
   "nazwa": "PokeQuest",
-  "adres": "83.31.20.118",
+  "adres": "83.5.250.93",
   "port": 25565,
   "lan": "192.168.1.10"
  },
@@ -279,10 +279,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.19.0.jar",
-   "sha1": "e0a3ce6e4d556d2e600417e6ede617b39b262c00",
-   "r": 1587428,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.19.0.jar"
+   "s": "mods/cobbleserwer-klawisze-2.20.0.jar",
+   "sha1": "782e6d91f27d0c4f4b53341c1cb742bb61b4b51a",
+   "r": 1591314,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.20.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -590,6 +590,6 @@
  "launcher": {
   "wersja": "1.2.3",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "5ceb50c0e4f916c65dfc39fb75058c4976ab5287"
+  "sha1": "f00c27265653012eb5b364c8807dbc78dadffffc"
  }
 }
