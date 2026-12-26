@@ -1,8 +1,8 @@
 {
  "format": 1,
- "numer": 20261226165632,
+ "numer": 20261226185601,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
- "wersja_paczki": "1.5.8",
+ "wersja_paczki": "1.5.9",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
@@ -18,6 +18,22 @@
  "tlo": "obrazy/tlo.jpg",
  "tlo_sha1": "86f5efefbe736628db378f022bd57ac99d19b2b6",
  "nowosci": [
+  {
+   "tytul": "Rajdy na bossa co 4 godziny",
+   "tekst": "O 2, 6, 10, 14, 18 i 22. Dwie minuty zapisów, potem 15 minut walki w Świątyni Burzy. Każdy uczestnik losuje nagrody, a co tydzień w puli jest 5 innych mega kamieni. Szczegóły: /rajd",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_noc.jpg",
+   "link": "",
+   "obraz_sha1": "b4468c654985db8063fea8a1a3a234f003a32a53"
+  },
+  {
+   "tytul": "Kosmetyki widoczne na postaci",
+   "tekst": "Skrzydła, czapki, plecaki i orbity widać teraz na graczach, wiele z nich się rusza. W oknie kosmetyków przymierzysz każdy na swojej postaci.",
+   "data": "26.12.2026",
+   "obraz": "obrazy/nowosc_dzien.jpg",
+   "link": "",
+   "obraz_sha1": "57db7074e7b53567ed12c09ef62b9e1b2dfa6b60"
+  },
   {
    "tytul": "Nowe eventy: TNT Run i Kowadła",
    "tekst": "Podłoga znika pod nogami albo kowadła lecą z nieba – wygrywa ostatni. Eventy ruszają same, gdy gra min. 5 osób. Zwycięzca losuje klucz, Shiny Token, Token IV, Mega Stone i inne.",
@@ -295,10 +311,10 @@
    "u": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
   },
   {
-   "s": "mods/cobbleserwer-klawisze-2.22.0.jar",
-   "sha1": "e316e0cf190a86187fcf7a72eefc3badae853f3d",
-   "r": 1597928,
-   "u": "paczka/mods/cobbleserwer-klawisze-2.22.0.jar"
+   "s": "mods/cobbleserwer-klawisze-2.24.0.jar",
+   "sha1": "9ad496461200211475e3d2e001f5115807341848",
+   "r": 4069507,
+   "u": "paczka/mods/cobbleserwer-klawisze-2.24.0.jar"
   },
   {
    "s": "mods/cosmeticarmorreworkedforked-fabric-1.21.1-0.0.4.jar",
@@ -518,8 +534,8 @@
   },
   {
    "s": "resourcepacks/CobbleSerwer-RP.zip",
-   "sha1": "e38c849749517a4951eedb03ebf575c303d53f79",
-   "r": 1695780,
+   "sha1": "0f46923ac09690040341785df6f0fc7eb5ea696a",
+   "r": 4149709,
    "u": "paczka/resourcepacks/CobbleSerwer-RP.zip"
   },
   {
@@ -606,6 +622,6 @@
  "launcher": {
   "wersja": "1.2.3",
   "url": "launcher/PokeQuest.exe",
-  "sha1": "d14427649455c3e08285816afadc1ac9215f7f24"
+  "sha1": "3a013d4e93c66f6af3a3597b503a59083fcc8464"
  }
 }
