@@ -1,13 +1,13 @@
 {
  "format": 1,
- "numer": 20261226205720,
+ "numer": 20261227114553,
  "baza": "https://raw.githubusercontent.com/Restian5/pokequest-launcher/main/",
  "wersja_paczki": "1.5.11",
  "minecraft": "1.21.1",
  "fabric": "0.20.1",
  "serwer": {
   "nazwa": "PokeQuest",
-  "adres": "83.5.250.93",
+  "adres": "79.184.35.247",
   "port": 25565,
   "lan": "192.168.1.10"
  },
